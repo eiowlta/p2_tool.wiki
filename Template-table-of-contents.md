@@ -1,5 +1,5 @@
 # File directory
-cpk## 
+## cpk - contains images
 * bt_menu.bin$ "combat ui"
 * * 2.gim "Image tile, combat UI, AUTO, RE, PACT, SKIP"
 * * 6.png "Image tile, combat UI, NORMAL SINGLE Pact REAL SIMPLE"
@@ -62,7 +62,7 @@ cpk##
 * tilecg.bin$
 * * 7.png "start of the game. disclaimer slide 1."
 * * 13.png "start of the game. disclaimer slide 2."
-## eboot
+## eboot - contains tables
 * asm "these are scripts that are needed to make the mod work. do not alter them unless you know what you're doing."
 * * contact_script.js
 * * iso_loading.js
@@ -103,13 +103,13 @@ cpk##
 * subs "subtitles for the 2 fmvs that have japanese voice acting."
 * * F0143.srt "video subtitles, tatsuya remembering maya's death on the other side."
 * * F0154.srt "video subtitles, tatsuya remembering the end of innocent sin, the final goodbye before everyone lost their memories."
-## font "if you need special characters for your translation you need to add them here. Replace an empty slot."
+## font - contains font images, add special characters here
 * font_info_small.json "this maps the contents of the font_small.png, in the correct coordinate (just count, they're in order) declare the symbol that you have drawn in the png file."
 * font_info.json "this maps the contents of the font0 and font1 files, one after the after. Type in the symbol in the coordinate that matches the location that you drew your symbol into."
 * font_small.png "this is a smaller sized font used in some parts of the game."
 * font0.png "these two have the normal sized font used in most parts of the game. Open the font map in an image editing program and draw your special character as a 16x16 unit."
 * font1.png
-## text "the main folder, contains the buld of the text of the game."
+## text - contains the dialogue script and the bulk of the text in the game
 * contact
 * * _enemy.bnp$ "dialogue with demons during contact. Each file here is one enemy, many of them share 'tones' and are very similar, complete duplicates have been merged in this template, that's why file6-gentleman is not here, since it was a complete copy of another gentleman."
 * * * 10, 50, 126, 156, 162, 172, 180 - lunatic ton
