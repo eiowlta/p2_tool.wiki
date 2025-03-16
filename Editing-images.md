@@ -9,7 +9,7 @@ You can use the toolset to extract a png version of the file if needed.
 Open up your modding parent directory in Visual studio code, open the terminal and type:
 `p2_modtool extractAll .\batsu.iso --output .\extraction --game ep --locale jp`
 This assumes you have placed your source iso in your parent directory, if you have placed it inside the p2ep_template folder you should type:
-`p2_modtool extractAll .\p2ep_template-main\batsu.iso --output .\extraction --game ep --locale jp`
+`p2_modtool extractAll .\p2ep_template\batsu.iso --output .\extraction --game ep --locale jp`
 
 This will create a folder in your parent directory called extraction, it should look very similar to the template but you should be able to find all gim files with corresponding png files in there by navigating to:
 \PSP_GAME\USRDIR\pack\P2PT_ALL.cpk$
