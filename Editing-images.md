@@ -20,3 +20,5 @@ In this example line you have named your iso "innocentsin.iso" and placed it in 
 This will create a folder in your parent directory called extraction, it should look very similar to the template but you should be able to find all gim files with corresponding png files in there by navigating to:
 \PSP_GAME\USRDIR\pack\P2PT_ALL.cpk$
 Find the images that lacked png files in the template and copy them over to their folders and you can start editing them. 
+
+This method extracts everything from the game so you can also use this to get the complete Japanese script of eternal punishment or the complete English script of Innocent Sin. 
