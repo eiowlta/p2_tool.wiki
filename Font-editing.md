@@ -7,7 +7,9 @@ In the following example we will add support for three germanic characters ü ä
         "left": 3,
         "width": 6
     },
+
 After this we copy in three more entries and modify them. Put the character in the first field, in the second field write in how many empty pixels there were on the left side of the character that you drew and in the third field count how many pixels wide your drawing is. This is necessary to make the variable width font function correctly, it is not needed for monospaced scripts like Korean and Chinese. With my drawings, my file now has these entries, if your characters were wider or closer to the left border then your entries will be different.
+
     {
         "char": "Z",
         "left": 3,
@@ -33,7 +35,10 @@ After this we copy in three more entries and modify them. Put the character in t
         "left": 3,
         "width": 6
     },
+
 Paste in your entries into the lower case portion of the file too.
 Next you will do the same thing for the normal font in font0 and font1. Draw your characters and then update font_info.json in both the upper and lower case part of the file. Here's my upper case example:
+
 {"char":"Z","left":2,"width":12},{"char":"Ü","left":3,"width":12},{"char":"Ä","left":3,"width":11},{"char":"Ö","left":2,"width":12}{"char":"a","left":4,"width":10},
+
 You can now use your custom characters to translate the text of the game, the text in found in the text folder and the strings and subs folders in eboot. 
