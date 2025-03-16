@@ -49,4 +49,4 @@ Next you will do the same thing for the normal font in font0 and font1. Draw you
 
 {"char":"Z","left":2,"width":12},{"char":"Ü","left":3,"width":12},{"char":"Ä","left":3,"width":11},{"char":"Ö","left":2,"width":12}{"char":"a","left":4,"width":10},
 
-You can now use your custom characters to translate the text of the game, the text in found in the text folder and the strings and subs folders in eboot. 
+You can now use your custom characters to translate the text of the game, the text is found in the text folder and the strings and subs folders in eboot. 
