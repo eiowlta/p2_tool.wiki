@@ -1,8 +1,11 @@
 If you are translating the game to a language that requires special characters you need to add those characters to the font folder in the template.
-Here you can find 3 png image files that contain the font. Open them up in an image editing program. For example, I use piskel since it will nicely create a grid for you so you can see where the field for each letter is. Find an empty slot, for example after Z and draw your custom characters. In the font_small file you need to add an upper case and lower case version of your letter in a tall and narrow font that's used in some ui elements. In the font0 you should add a normal upper case version of your letter and in font1 you can add the normal lower case letter. You do not have to separate upper and lower case letters like this in font1 and font0 but it will make things easier for you to remember if they are grouped with the other upper and lower case letters in the latin alphabet. 
+Here you can find 3 png image files that contain the font. Open them up in an image editing program. For example, I use piskel since it will nicely create a grid for you so you can see where the field for each letter is. Find an empty slot, for example after Z and draw your custom characters. 
 
-In the following example we will add support for three germanic characters ü ä ö. We draw our three custom characters in font_small.png after Z and z. 
 ![font_small (1)](https://github.com/user-attachments/assets/ba7f3638-6c98-4996-a0df-f318974d6c27)
+
+In the font_small file you need to add an upper case and lower case version of your letter in a tall and narrow font that's used in some ui elements. In the font0 you should add a normal upper case version of your letter and in font1 you can add the normal lower case letter. You do not have to separate upper and lower case letters like this in font1 and font0 but it will make things easier for you to remember if they are grouped with the other upper and lower case letters in the latin alphabet. 
+
+In the following example we will add support for three germanic characters ü ä ö. We draw our three custom characters in font_small.png after Z and z.
 
 ![font_small (2)](https://github.com/user-attachments/assets/83543056-fdd2-4b1b-b993-2e1c0cd3c10c)
 
