@@ -15,7 +15,7 @@ This assumes you have placed your source iso in your parent directory, if you ha
 If you are extracting images from Innocent Sin then you have to direct the tool to the location of your innocent sin iso file, declare that the game as "is" and that the locale is "en" if you are using the English version, finally declare if you have a European or North American iso (us or eu).
 
 In this example line you have named your iso "innocentsin.iso" and placed it in the parent directory and you have the European version of the English release:
-`p2_modtool extractAll .\innocentsin.iso --output .\extraction --game is --locale en --variant EU`
+`p2_modtool extractAll .\innocentsin.iso --output .\extraction --game is --locale en --variant eu`
 
 This will create a folder in your parent directory called extraction, it should look very similar to the template but you should be able to find all gim files with corresponding png files in there by navigating to:
 \PSP_GAME\USRDIR\pack\P2PT_ALL.cpk$
