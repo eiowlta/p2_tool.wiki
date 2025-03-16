@@ -1,11 +1,19 @@
-Image files can be found in the cpk. 
+# Editing from the template
+If you are editing EP the full English script can be found in the template. 
+Open the template folder in a text editor and search the text you want to edit and overwrite it.
+
+If you want the Japanese script then you need to extract it first.
+
+If you want to edit images, the files can be found in the cpk folder. 
 To edit an image open the png up in an image editing program. 
 For example, I use Piskel since it nicely sets up grids in the image.
 Replace the original png with your edited image and build the iso. 
 
-If the file you want to edit is in gim format, check the table of contents to see if you actually need to edit it or if its a graphic without any text in it. 
+If the image file you want to edit is in gim format, check the table of contents to see if you actually need to edit it or if its a graphic without any text in it. 
 
-You can use the toolset to extract a png version of the file if needed. 
+# Extractions
+If you need the Japanese script or a png version of a gim file you can extract them from the Japanese iso.
+
 Open up your modding parent directory in Visual studio code, open the terminal and type:
 `p2_modtool extractAll .\batsu.iso --output .\extraction --game ep --locale jp`
 
@@ -21,4 +29,4 @@ This will create a folder in your parent directory called extraction, it should 
 \PSP_GAME\USRDIR\pack\P2PT_ALL.cpk$
 Find the images that lacked png files in the template and copy them over to their folders and you can start editing them. 
 
-This method extracts everything from the game so you can also use this to get the complete Japanese script of eternal punishment or the complete English script of Innocent Sin. 
+This method extracts everything from the game so you will also get the Japanese script of eternal punishment or the complete English script of Innocent Sin in the event.bin$ folder. 
